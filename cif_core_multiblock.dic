@@ -11,7 +11,7 @@ data_CIF_CORE_MULTIBLOCK
     _dictionary.title             CIF_CORE_MULTIBLOCK
     _dictionary.class             Instance
     _dictionary.version           1.1.1-dev
-    _dictionary.date              2026-08-05
+    _dictionary.date              2026-12-20
     _dictionary.uri
 ;\
 https://raw.githubusercontent.com/COMCIFS/cif_core_multiblock/main/\
@@ -1535,7 +1535,7 @@ save_
        Renamed dictionary to CIF_CORE_MULTIBLOCK and adjusted the head
        category name accordingly.
 ;
-         1.1.1-dev                2026-08-05
+         1.1.1-dev                2026-12-20
 ;
        # Add update summary below and change date above until ready for
        # release.
